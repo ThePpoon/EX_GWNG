@@ -662,6 +662,9 @@ body::before{opacity:.35}
 .splash h1 span{color:#c9973a}
 @media (max-width:860px){.hero{padding:24px 18px 96px}.hero__art{top:auto!important;height:120px!important}.hero .btn--ghost{display:none}}
 @media (prefers-reduced-motion:reduce){.bunting,.hero__cloud,.hero__bird,.hero__sun,.hero__ray{animation:none}}
+.splash>*:not(.cactus):not(.splash__rings){position:relative;z-index:1}
+.splash>small{position:absolute!important}
+@media (max-width:600px){.splash .cactus{width:38px!important;opacity:.75}.splash .cactus:last-of-type{width:46px!important}.splash small{bottom:16px;padding:0 60px;line-height:1.6;letter-spacing:.12em}}
 
 @media (max-width:860px){.hide-sm{display:none!important}}
 
